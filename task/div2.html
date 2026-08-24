@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            height: 500px;
+            width: 500px;
+            border: 1px solid;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            /* flex-direction: column-reverse; */
+             flex-direction: row ;
+            flex-wrap:wrap;
+            align-content: center;
+            row-gap: 20px; 
+        }
+        #parent div{
+            height: 100px;
+            width: 100px;
+            border: 1px solid red;
+            font-size: 60px;
+        }
+
+        /* #parent div:nth-child(2n+2){
+            background-color: blue;
+        } */
+        #parent div:first-child{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+</body>
+</html>

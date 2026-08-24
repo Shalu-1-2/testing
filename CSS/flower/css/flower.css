@@ -1,0 +1,176 @@
+#outer {
+	height: 1700px;
+	width: 1400px;
+	border: 1px solid pink;
+	margin: 0px auto;
+	background-color: pink;
+}
+
+#main {
+	height: 1530px;
+	width: 1200px;
+	border: 1px solid;
+	margin-top: 100px;
+	margin-left: 100px;
+	background-color: #00ffff;
+
+}
+
+#row1 {
+	height: 700px;
+	width: 1200px;
+	/* //border: 1px solid; */
+
+}
+
+#row2 {
+	height: 500px;
+	width: 1200px;
+	/* // border: 1px solid; */
+
+}
+
+#row3 {
+	height: 50px;
+	width: 1200px;
+	/* //border: 1px solid; */
+
+}
+
+#row4 {
+	height: 200px;
+	width: 1200px;
+	/* // border: 1px solid; */
+
+}
+
+#box {
+	height: 555px;
+	width: 550px;
+	margin-top: 143px;
+	margin-left: 375px;
+	float: left;
+}
+
+#col1 {
+	height: 225px;
+	width: 550px;
+}
+
+#col2 {
+	height: 100px;
+	width: 550px;
+
+}
+
+#col3 {
+	height: 225px;
+	width: 550px;
+}
+
+#sun {
+	height: 200px;
+	width: 200px;
+	border-radius: 100px;
+	margin-top: 10px;
+	margin-left: 50px;
+	float: right;
+	background-color: orange;
+	box-shadow: 10px 10px 20px 10px orange;
+}
+
+#f1 {
+	height: 225px;
+	width: 225px;
+	float: left;
+	border-radius: 180px 180px 0px 180px;
+	background-color: yellow;
+}
+
+#f2 {
+	height: 225px;
+	width: 225px;
+	float: right;
+	border-radius: 180px 180px 180px 0px;
+	background-color: yellow;
+}
+
+#f3 {
+	height: 225px;
+	width: 225px;
+	float: left;
+	border-radius: 180px 0px 180px 180px;
+	background-color: yellow;
+}
+
+#f4 {
+	height: 225px;
+	width: 225px;
+	float: right;
+	border-radius: 0px 180px 180px 180px;
+	background-color: yellow;
+}
+
+#circle {
+	height: 100px;
+	width: 100px;
+	margin-left: 225px;
+	border-radius: 50px;
+	background-color: maroon;
+}
+
+#box1 {
+	height: 500px;
+	width: 615px;
+	float: left;
+}
+
+#box2 {
+	height: 500px;
+	width: 80px;
+	border-left: 10px solid;
+	border-right: 10px solid;
+	box-sizing: border-box;
+	float: left;
+}
+
+#box3 {
+	height: 500px;
+	width: 500px;
+	float: left;
+}
+
+#u {
+	height: 50px;
+	width: 400px;
+	border-radius: 20px;
+	margin-left: 450px;
+	background-color: blue;
+}
+
+#u1 {
+	height: 200px;
+	width: 350px;
+	border-radius: 0px 0px 80px 80px;
+	margin-left: 475px;
+	background-color: blue;
+}
+
+#g1 {
+	height: 80px;
+	width: 150px;
+	border-radius: 0px 70px 0px 80px;
+	margin-left: 462px;
+	margin-top: 300px;
+	background-color: green;
+}
+
+#g2 {
+	height: 80px;
+	width: 150px;
+	border-radius: 70px 0px 80px 0px;
+	margin-right: 462px;
+	margin-top: 200px;
+	float: left;
+	background-color: green;
+}
