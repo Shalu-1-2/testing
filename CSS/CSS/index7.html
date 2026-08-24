@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #inp {
+            width: 50vw;
+            margin: 200px auto;
+            padding: 10px 20px;
+            font-size: 20px;
+            /* outline: none; */
+            /* border: none; */
+        }
+
+        #inp:focus {
+            outline: 2px solid red;
+            border-radius: 15px;
+            outline: none;
+        }
+        #inp::placeholder{
+            color: red;
+            font-weight: 400px;
+        }
+        input {
+            width: 50vw;
+            margin: 200px auto;
+            padding: 10px 20px;
+            font-size: 20px;
+            /* outline: none; */
+            /* border: none; */
+        }
+
+       input :focus {
+            outline: 2px solid red;
+            border-radius: 15px;
+            outline: none;
+       }
+
+        input:disabled{
+            background-color: darkslategray;
+            color: white;
+        }
+        button{  
+            background-color: green;
+            padding: 10px 25px;
+            border: none;
+            font-size: 20px;
+            color: white;
+            border-radius: 20px;
+        }
+        button:active{
+            transform: scale(1.03);
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" placeholder="Enter your Name" id="inp">
+
+    <input type="text" placeholder="Enter your last Name" id="inp1" disabled>
+
+    <button>Submit</button>
+</body>
+
+</html>
