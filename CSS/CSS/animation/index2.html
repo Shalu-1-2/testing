@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer {
+            height: 700px;
+            width: 710px;
+            border: 1px solid;
+            position: absolute;
+        }
+
+        .sun {
+            height: 70px;
+            width: 80px;
+            background-color: orange;
+            border-radius: 50%;
+            margin: auto;
+            animation: sunanimation 5s linear infinite reverse;
+        }
+
+        @keyframes sunanimation {
+            from {
+                transform: translateY(0px);
+            }
+
+            to {
+                transform: translateY(300px);
+            }
+        }
+
+        #img {
+            width: 100%;
+            position: relative;
+            top: 120px;
+            z-index: 1;
+        }
+
+        #img2 {
+            height: 100px;
+            width: 150px;
+            position: relative;
+            top: 150px;
+            animation: cloudanimation 5s linear infinite reverse;
+        }
+
+        #img3 {
+            height: 100px;
+            width: 150px;
+            position: relative;
+            top: 120px;
+            animation: cloudanimation1 3s linear infinite reverse;
+        }
+
+        #img4 {
+            height: 100px;
+            width: 170px;
+            position: relative;
+            top: 180px;
+            animation: cloudanimation2 3s linear infinite reverse;
+        }
+
+        @keyframes cloudanimation {
+            from {
+                transform: translateX(0px);
+            }
+
+            to {
+                transform: translateX(500px);
+            }
+        }
+
+        @keyframes cloudanimation1 {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        @keyframes cloudanimation2 {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer">
+        <div class="sun"></div>
+
+        <img src="image2.png" alt="" id="img2">
+        <img src="image3.png" alt="" id="img3">
+        <img src="image4 (2).png" alt="" id="img4">
+        <img src="image1.png" alt="" id="img">
+    </div>
+</body>
+
+</html>

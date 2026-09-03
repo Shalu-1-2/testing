@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #btn1 {
+            height: 50px;
+            width: 50px;
+            background-color: green;
+            border-radius: 50%;
+            color: white;
+            padding: 10px;
+            border: none;
+            font-size: 20px;
+            align-items: center;
+            position: fixed;
+            right: 50px;
+            bottom: 300px;
+        }
+
+        #btn2 {
+            height: 50px;
+            width: 50px;
+            background-color: blue;
+            border-radius: 50%;
+            color: white;
+            padding: 10px;
+            border: none;
+            font-size: 20px;
+            align-items: center;
+            position: fixed;
+            right: 50px;
+            bottom: 200px;
+        }
+
+        #btn3 {
+            height: 50px;
+            width: 50px;
+            background-color: palevioletred;
+            border-radius: 50%;
+            color: white;
+            padding: 10px;
+            border: none;
+            font-size: 20px;
+            align-items: center;
+            position: fixed;
+            right: 50px;
+            bottom: 100px;
+        }
+
+        #btn4 {
+            height: 50px;
+            width: 100px;
+            background-color: yellow;
+            border-radius: 10%;
+            color: black;
+            padding: 10px;
+            border: none;
+            font-size: 20px;
+            align-items: center;
+            position: fixed;
+            right: 50px;
+            bottom: 10px;
+        }
+
+
+        .chatbot {
+            height: 500px;
+            width: 400px;
+            border: none;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+            /* display: none; */
+            margin: auto;
+            position: relative;
+        }
+
+.span{
+    width:70%;
+
+}
+        img {
+            height: 50px;
+            width: 100px;
+        }
+
+        #image {
+            height: 50px;
+            width: 50px;
+            margin: 15px;
+            margin-top: 15px;
+            border-radius: 50%;
+        }
+
+        .chat-body {
+            height: 270px;
+        }
+
+        .chat-box {
+            height: 40px;
+            width: 150px;
+            border-radius: 15px;
+            background-color: lightgreen;
+            margin: 50px;
+            padding: 20px;
+        }
+
+        .chat-box2 {
+            height: 40px;
+            width: 150px;
+            border-radius: 15px;
+            background-color: lightgreen;
+            padding: 20px;
+            margin-left: 200px;
+        }
+
+        .footer {
+            height: 40px;
+            margin: auto;
+            width: 360px;
+            border-radius: 50px;
+            padding: 10px;
+            background-color: rgb(222, 218, 218);
+        }
+
+        .header {
+            width: 100%;
+            display: inline-flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+
+        /* .span {
+            position: fixed;
+            left: 100px;
+            top: 50px;
+
+        } */
+
+        .icon {
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            padding: 8px;
+            font-size: 22px;
+            color: white;
+            background-color: green;
+            float: right;
+            margin-top: -5px;
+        }
+
+        #icon {
+            height: 100%;
+            width: 5%;
+            padding: 10px;
+            float: right;
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/brands.min.css"
+        integrity="sha512-m0oLz1v7KqlXtoyxY2LmR11D1iUnjOykxdeLg2FjtwKwPW78NYG5/XETzS+KDekWZqZIRsQNhPwpQuxtOQ4+nw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/fontawesome.min.css"
+        integrity="sha512-SMQ1DwSGiIDyNoXdQae7kUBADdtQa8Xsb3LxBxzAXExZNCCH/36yQSpZSYo1c6ckFshd1iMp9eD9+s9+tdhmyg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <button id="btn1"><i class="fa-brands fa-whatsapp"></i></button>
+    <button id="btn2"><i class="fa-brands fa-facebook-f"></i></button>
+    <button id="btn3"><i class="fa-brands fa-instagram"></i></button>
+    <button id="btn4" onclick="openBox()">Chatbote</button>
+
+    <div id="chat" class="chatbot">
+        <div class="header">
+            <div id="img">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU637S4HcQ8Y7Yelyi7XEsdTn1saG6bzWBdk2KFn1dzA&s=10"
+                    alt="" id="image">
+
+            </div>
+            <div class="span">Hello User...</div>
+
+            <div id="icon"><i class="fa-solid fa-xmark" onclick="closeBox()"></i></div>
+
+
+        </div>
+        <hr>
+        <div class="chat-body">
+            <div class="chat-box">
+                I need this ...
+            </div>
+            <div class="chat-box2">
+                Why ...
+            </div>
+        </div>
+        <div class="footer">
+            <div class="icon">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script>
+        let chat = document.getElementById('chat');
+
+
+        function openBox() {
+            chat.style.display = "block";
+        }
+
+        function closeBox() {
+            chat.style.display = "none";
+        }
+    </script>
+</body>
+
+</html>
