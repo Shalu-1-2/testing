@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            background-color: blue;
+            padding: 20px;
+            color: white;
+        }
+        #navlist{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        #navlist li{
+            list-style: none;
+            position: relative;
+        }
+        #navlist li a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+
+        }
+        #dropdown{
+            display: none;
+            width: 100px;
+            padding: 5px;
+            background-color: gold;
+            color: red;
+            position:absolute;
+            justify-content: center;
+            align-items: center;
+            top: 25px;
+        }
+        #navlist:hover #dropdown{
+            display: block;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul id="navlist">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li>
+                <a href="#">Gallery</a>
+                <ul id="dropdown">
+                    <li><a href="#">1</a></li>
+                    <li><a href="#">2</a></li>
+                    <li><a href="#">3</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</body>
+</html>
